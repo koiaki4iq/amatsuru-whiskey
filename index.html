@@ -1,0 +1,310 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+
+    <!--ビューポート-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>天鶴蒸留所</title>
+    <link href="css/reset.css" rel="stylesheet">
+    <link href="css/style-kyoutuu.css" rel="stylesheet">
+    <link href="css/style-saito.css" rel="stylesheet">
+    <link href="css/style-kikuchi.css" rel="stylesheet">
+    <link href="css/style-koide.css" rel="stylesheet">
+
+
+    <!-- googleフォント -->
+    <!-- Shippori Mincho -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap" rel="stylesheet">
+    <!-- Noto Serif JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap" rel="stylesheet">
+
+    <!--jQuery本体-->
+    <script src="js/jquery-1.11.2.min.js"></script>
+
+    <!--ready関数-->
+    <script>
+        $(function () {
+            "use strict";
+            {
+                const hamburger = document.querySelector('.hamburger');
+                const nav = document.querySelector('.nav');
+
+                hamburger.addEventListener('click', function () {
+                    hamburger.classList.toggle('open');
+                    nav.classList.toggle('open');
+                });
+            }
+        });
+    </script>
+    <script>
+        $(function () {
+            var slides = $('.top-hero-header .top-slide'); // スライドの総数を取得
+            var currentIndex = 0; // 現在のインデックス
+
+            function showSlide(index) {
+                slides.removeClass('active'); // 全てのスライドからactiveクラスを削除
+                slides.eq(index).addClass('active'); // 指定されたインデックスのスライドにactiveクラスを追加
+            }
+
+            // 次のスライドへ切り替える関数
+            function nextSlide() {
+                currentIndex++; // インデックスを増やす
+                if (currentIndex >= slides.length) { // 最後のスライドに達したら最初のスライドに戻る
+                    currentIndex = 0;
+                }
+                showSlide(currentIndex); // 新しいインデックスでスライド表示
+            }
+
+            // 指定した時間ごとにnextSlide関数を実行（例：3秒ごと）
+            setInterval(nextSlide, 5500); // 3000ミリ秒 = 3秒
+
+        });
+    </script>
+
+</head>
+
+<body id="top_page">
+    <div id="wrapper">
+
+        <!--ヒーローヘッダー-->
+        <div class="top-hero-header">
+            <div class="top-slide active">
+                <img src="img/top_heroheader7_1920800.png" width="1920" height="800" alt="山々と雲海">
+            </div>
+            <div class="top-slide">
+                <img src="img/top_heroheader2_1920800.png" width="1920" height="800" alt="ウイスキーのグラスと小説">
+            </div>
+            <div class="top-slide">
+                <img src="img/top_heroheader3_1920800.png" width="1920" height="800" alt="ポットスチル">
+            </div>
+            <div class="top-slide">
+                <img src="img/top_heroheader4_1920800.png" width="1920" height="800" alt="新緑のオークの木々">
+            </div>
+            <div class="top-slide">
+                <img src="img/top_heroheader5_1920800.png" width="1920" height="800" alt="通路の両側にウイスキーの樽が並んだ部屋">
+            </div>
+            <div class="top-slide">
+                <img src="img/top_heroheader6_1920800.png" width="1920" height="800" alt="ウイスキーグラスと天鶴ボトル3本">
+            </div>
+        </div>
+        <!--  -->
+        <header class="header">
+            <div class="top-globalnav">
+                <h2><a href="top.html"><img src="img/top_logomark_11727.png" width="117" height="27" alt="天鶴蒸留所ロゴ"></a>
+                </h2>
+                <nav class="top-nav">
+                    <ul>
+                        <li><a href="about-zyoryuzyo/about-zyoryuzyo.html">天鶴について</a></li>
+                        <li><a href="item-all/item-all.html">商品一覧</a></li>
+                        <li><a href="tempo/tempo.html">取扱店</a></li>
+                        <li><a href="about-us/about-us.html">天鶴の沿革</a></li>
+                    </ul>
+                    <!-- b3 -->
+                    <div class="header-book-btn">
+                        <a href="kengaku-yoyaku/kengaku-yoyaku.html" class="box-button box-button-short">見学予約</a>
+                    </div>
+                </nav>
+            </div>
+            <div class="header__container">
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="kengaku-yoyaku/kengaku-yoyaku.html">天鶴蒸留所見学のご予約</a></li>
+                        <li class="nav__item"><a href="about-zyoryuzyo/about-zyoryuzyo.html">天鶴について</a></li>
+                        <li class="nav__item"><a href="item-all/item-all.html">商品一覧</a></li>
+                        <li class="nav__item"><a href="tempo/tempo.html">取扱店</a></li>
+                        <li class="nav__item"><a href="about-us/about-us.html">天鶴の沿革</a></li>
+                        <li class="nav__item"><a href="top.html">home</a></li>
+                    </ul>
+                </nav>
+                <button type="button" class="hamburger">
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- main -->
+        <div class="top-news">
+            <section class="yohaku-yes yohaku-large  m-top-section-none">
+                <h1>お知らせ</h1>
+                <table class="top-table">
+                    <tr>
+                        <th>2025.10.15</th>
+                        <td>11月4日から11月12日まで、館内工事の為休業致します。</td>
+                    </tr>
+                    <tr>
+                        <th>2025.10.10</th>
+                        <td>2025秋冬限定ボトル「天鶴・雪花」発売。</td>
+                    </tr>
+                    <tr class="top-tabe-last">
+                        <th>2025.10.1</th>
+                        <td>雑誌「LABo」で天鶴蒸留所が紹介されました。</td>
+                    </tr>
+                </table>
+            </section>
+        </div>
+
+        <!--about zyoryuzyo-->
+        <!-- 11 -->
+        <div class="yohaku">
+            <section class="yohaku-yes yohaku-mini m-top-section-none">
+                <h1>天鶴蒸留所について</h1>
+                <div class="top-about">
+                    <div class="top-about-text">
+                        <p>神話に彩られた天孫降臨の地に佇む天鶴蒸留所。<br>霧深い谷に湧く清流と豊かな森の恵みを受け、<br>匠の技と共に受け継がれる味わいは、<br>悠久の自然と永遠の価値を刻みます。</p>
+                        <div class="center">
+                            <a href="about-zyoryuzyo/about-zyoryuzyo.html" class="underbar-button">＞詳しく見る</a>
+                        </div>
+                    </div>
+                    <div class="top-about-img01"><img src="img/top_about3_518345.png" width="518" height="345"
+                            alt="木々の木漏れ日と清流"></div>
+                    <div class="top-about-img02"><img src="img/top_about2_209207.png" width="209" height="207"
+                            alt="ローズマリーの燻製のウイスキー"></div>
+                </div>
+            </section>
+        </div>
+
+        <!--items-->
+        <!-- 15 -->
+        <div class="yohaku">
+            <section class="yohaku-yes <!--yohaku-large-->  m-top-section-none top-add-later ">     <!--yohaku-largeコメントアウト、top-add-later追加(菊池)-->
+                <h1>商品一覧</h1>
+                <div class="top-items">
+                    <div class="top-items-df01">
+                        <div><img src="img/top_shouhin_top.png" width="169" height="169" alt="天鶴18年の宣材写真"></div>
+                        <div>
+                            <h2>天鶴18年</h2>
+                            <p>18年の熟成が紡ぐ、静かで荘厳な余韻。<br>熟成感と深みを追求した、贅沢なブレンデッドウイスキー。</p>
+                        </div>
+                    </div>
+                    <div class="top-items-df02">
+                        <img src="img/top_bottle4_80234.png" width="80" height="234" alt="天鶴フラグシップ">
+                        <img src="img/top_bottle5_80234.png" width="80" height="234" alt="天鶴18年">
+                        <img src="img/top_bottle6_80234.png" width="80" height="234" alt="天鶴季節限定">
+                    </div>
+                    <div>
+                        <div class="top-items-df03">
+                            <p class="top-amaturu-flag">天鶴</p>
+                            <p class="top-amaturu-18">天鶴18年</p>
+                            <p class="top-amaturu-ltd">天鶴・雪花</p>
+                        </div>
+                        <div class="center">
+                            <a href="item-all/item-all.html" class="underbar-button">＞詳しく見る</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!--見学-->
+        <!-- 13 -->
+        <div class="yohaku">
+            <section class="yohaku-yes yohaku-small m-top-section-none">
+                <h1>見学について</h1>
+                <div class="top-kengaku">
+                    <div class="top-kengaku-text">
+                        <h3>五感で楽しむ、天鶴蒸留所のこだわり体験</h3>
+                        <p>ポットスチルの熱気に包まれ、熟成庫の静寂に<br>耳をすませ、深みのある味わいを堪能する。<br>その一連の体験は、自らの人生を彩る<br>物語として語られるでしょう。</p>
+                        <div class="center">
+                            <a href="about-zyoryuzyo/about-zyoryuzyo.html#fromtop" class="underbar-button">＞詳しく見る</a>
+                        </div>
+                        <div class="top-kengaku-img01"><img src="img/top_book1_463307.png" width="463" height="307"
+                                alt="蒸留所内の景観"></div>
+                        <div class="top-kengaku-img02"><img src="img/top_book2_267188.png" width="267" height="188"
+                                alt="天鶴蒸留所のテイスティング体験"></div>
+                    </div>
+            </section>
+            <!-- 15 -->
+            <div class="yohaku">
+                <section class="yohaku-yes yohaku-large  m-top-section-none">
+                    <div class="top-kengaku-yoyaku">
+                        <h1>見学予約</h1>
+                        <div class="center">
+                            <a href="kengaku-yoyaku/kengaku-yoyaku.html" class="box-button box-button-long">予約ページへ</a>
+                        </div>
+                        <div class="top-yoyaku-tel">
+                            <p>お電話でのお問い合わせ</p>
+                            <p>10：00～17：00 月〜金（祝日を除く）</p>
+                            <p>000-000-0000</p>
+                        </div>
+                    </div>
+
+                </section>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <div class="footer-wrapper">
+            <footer class="top-footer">
+                <div class="footer-df01">
+                    <div>
+                        <div class="footer-info">
+                            <div>
+                                <h2>天鶴蒸留所</h2>
+                            </div>
+                            <table class="footer-table">
+                                <tr>
+                                    <th>営業時間</th>
+                                    <td>9:00〜16:00</td>
+                                </tr>
+                                <tr>
+                                    <th>休館日</th>
+                                    <td>12/29〜1/3 ※臨時休業あり</td>
+                                </tr>
+                                <tr>
+                                    <th>所在地</th>
+                                    <td>〒000-0000 宮崎県天鶴市天鶴町0-0-0</td>
+                                </tr>
+                                <tr>
+                                    <th>電話番号</th>
+                                    <td>000-000-0000</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="footer-links">
+                            <a href="kaisya-gaiyo/kaisya-gaiyo.html">
+                                <p>会社概要</p>
+                            </a>
+                            <a href="privacy-policy/privacy-policy.html">
+                                <p>プライバシーポリシー</p>
+                            </a>
+                            <a href="toiawase/toiawase.html">
+                                <p>お問い合わせ</p>
+                            </a>
+                            <a href="top.html">
+                                <p>HOME</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-map"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d107386.7858518494!2d131.34009560595064!3d32.743517102274616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sja!2sjp!4v1759999570586!5m2!1sja!2sjp"
+                            width="500" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="footer-df02">
+                    <div class="footer-df03">
+                        <div>
+                            <p>お酒は20歳になってから。飲み過ぎには注意しましょう。 飲酒運転は法律で禁止されています。 </p>
+                        </div>
+                        <div>
+                            <p>妊娠中や授乳期の飲酒は胎児・乳児の発育に影響するおそれがありますので、気をつけましょう。</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>© 2025 株式会社 天鶴</h4>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+    </div>
+</body>
+
+</html>

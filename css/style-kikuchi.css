@@ -1,0 +1,485 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* 小出さんtop ***********************/
+
+.top-items-df02{
+margin: 0 auto !important;
+}
+.top-items-df03 {
+margin: 0 auto 50px auto !important;
+}
+
+@media only screen and (max-width: 768px) {
+    .top-add-later {
+        padding-left: 23.3333vw;
+        padding-right: 23.3333vw;
+    }
+}
+
+
+/*********************** 小出さんtop**/
+
+/**********************************************/
+/*              蒸留所について  　　　　　　　　　*/
+/**********************************************/
+
+/* 天鶴蒸留所について **********************/
+.about-zyoryuzyo-fv{
+    height: auto !important;
+}
+
+.about-zyoryuzyo-merit{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.about-zyoryuzyo-merit-r{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    margin-top: 10%;
+}
+
+.about-zyoryuzyo-merit-img{
+    width: 50%;
+}
+.about-zyoryuzyo-merit-txt {
+    width: 40%;
+}
+.about-zyoryuzyo-merit-txt h2{
+    margin-bottom: 50px;
+}
+
+.about-zyoryuzyo-merit-img-big {
+    max-width: 100%; 
+    height: auto;
+    margin-bottom: calc(100%*20/480);
+}
+.about-zyoryuzyo-merit-img-small{
+    display: flex;
+    justify-content: space-between;
+}
+.about-zyoryuzyo-merit-img-small img {
+    width: 48%; 
+    height: auto;
+}
+
+/* 製造工程スライド **********************/
+
+/* ★全幅表示と最大幅の制御★ */
+.about-zyoryuzyo-wrapper {
+    width: 100%;           
+    /* max-width: 1200px; */
+    margin: 0 auto;        
+}
+/* 画像自体のサイズと縦横比の維持 */
+.about-zyoryuzyo-container img {
+    height: auto; 
+    width: 100%;        
+    /* object-fitを削除またはunsetにし、トリミングを防ぐ */
+    object-fit: unset; 
+    vertical-align: top; 
+}
+/* スライド間の余白調整 */
+.about-zyoryuzyo-container .slick-slide {
+    padding: 0 0.2%; /* スライド間の隙間 */
+    box-sizing: border-box; 
+}
+/* 縦並び対策と安定化 */
+.slick-list,
+.slick-track {
+    min-width: 0;
+}
+
+/* 見学ツアー **********************/
+.about-zyoryuzyo-tour{
+display: flex;
+justify-content: center;
+margin-bottom: 80px;
+}
+.about-zyoryuzyo-tour-content{
+    display: flex;
+    align-items: center;
+    gap: 10%;
+}
+.about-zyoryuzyo-tour-content img ,.about-zyoryuzyo-tour-content-r img{
+    width: 50%;
+}
+.about-zyoryuzyo-tour-content-r{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 10%;
+    margin: 10% 0;
+}
+.about-zyoryuzyo-tour-content-txt h2{
+    margin-bottom: 50px;
+}
+
+/* 見学ツアー概要 **********************/
+.about-zyoryuzyo-tour-summary{
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    padding: 0 4em;
+}
+.about-zyoryuzyo-tour-summary tr{
+    border-bottom: 1px solid #E9E9E8;
+}
+.about-zyoryuzyo-tour-summary td{
+    padding: 2em 0 2em 5em;
+}
+.about-zyoryuzyo-tour-summary th{
+    white-space: nowrap;
+}
+
+/* 蒸留所について　タブレットレイアウト : 768 px以下**********************/
+
+@media only screen and (max-width: 768px) {
+    /* 天鶴蒸留所について */
+    .about-zyoryuzyo-merit ,.about-zyoryuzyo-merit-r{
+        display: block;
+    }
+    .about-zyoryuzyo-merit-img{
+        width: 100%;
+        margin-bottom: 10%;
+    }
+    .about-zyoryuzyo-merit-txt {
+        width: 100%;
+    }
+    /* 見学ツアー */
+    .about-zyoryuzyo-tour-content ,.about-zyoryuzyo-tour-content-r{
+        display: block;
+
+    }
+    .about-zyoryuzyo-tour-content img ,.about-zyoryuzyo-tour-content-r img{
+        width: 100%;
+        margin-bottom: 10%;
+    }
+    .about-zyoryuzyo-tour-summary-side-yohaku{
+        padding: 0 8.3333vw;
+    }
+}
+
+
+/**********************************************/
+/*              会社概要  　　　　　　　　　*/
+/**********************************************/
+.about-zyoryuzyo-company-summary{
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    padding: 0 4em;
+}
+.about-zyoryuzyo-company-summary tr{
+    border-bottom: 1px solid #E9E9E8;
+}
+.about-zyoryuzyo-company-summary td{
+    padding: 2em 0 2em 8em;
+}
+
+/* タブレットレイアウト : 768 px以下 *********************/
+
+@media only screen and (max-width: 768px) {
+    .about-zyoryuzyo-company-summary-side-yohaku{
+        padding: 0 8.3333vw;
+    }
+}
+
+
+/**********************************************/
+/*              見学予約 　　　　　　　　　*/
+/**********************************************/
+
+/* 見学ツアー概要のCSSは蒸留所についてページと同じ *********/
+
+/* ご予約フォーム *********************/
+
+.kengaku-yoyaku-input-form h2{
+    margin-bottom: 50px;
+}
+
+/* 希望日入力フォーム幅 */
+.kengaku-yoyaku-date{
+    width: 35%;
+}
+/* 人数入力フォーム幅 */
+.kengaku-yoyaku-input-people{
+    width: 25%;
+}
+
+/* カレンダー *****************************************/
+
+/* ------------------------------------
+ * Datepickerの共通デザイン調整
+ * ------------------------------------ */
+/* カレンダー全体のフォントサイズを調整 */
+#kengaku-yoyaku-calendar {
+    font-size: 20px !important; 
+}
+
+/* ------------------------------------
+ * 曜日（土日）の色の変更
+ * ------------------------------------ */
+/* 日曜日（SUN）の文字色を赤 */
+.ui-datepicker th:first-child {
+    color: red !important;
+}
+/* 土曜日（SAT）の文字色を青 */
+.ui-datepicker th:last-child {
+    color: blue !important;
+}
+/* ------------------------------------
+ * 定休日のデザイン
+ * ------------------------------------ */
+.kengaku-yoyaku-holiday a {
+    background-color: #f0f0f0 !important; 
+    color: #b0b0b0 !important;
+    cursor: default !important;
+    text-decoration: line-through;
+}
+
+/* ------------------------------------
+ * 選択中の日付の色を変更
+ * ------------------------------------ */
+/* .ui-state-active は選択した日付に付くクラスです */
+.ui-datepicker .ui-state-active {
+    background: #769C83 !important; 
+    color: #fff !important; 
+    border-color: #769C83 !important;
+}
+
+/* ------------------------------------
+ * Datepickerのボタンを完全に非表示
+ * ------------------------------------ */
+/* Datepickerが生成するボタン要素を非表示にします */
+.ui-datepicker-trigger {
+    display: none !important;
+}
+
+/* カレンダー終わり *****************************************/
+
+/* チェックボックス *****************************************/
+
+/* チェックボックスの基本的なスタイル：色、サイズ、外観をラジオボタンに合わせる */
+.kengaku-yoyaku-input-form input[type="checkbox"] {
+    /* 既存のラジオボタンのコードから流用 */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 1.8rem;
+    height: 1.8rem;
+
+    padding: 0;
+
+    border: 1px solid #769C83; /* 枠線の色 */
+    border-radius: 2px; /* チェックボックス角丸 */
+    outline: none;
+    cursor: pointer;
+    vertical-align: middle;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 4px 5px 0 0;
+    
+    /* チェックマークの色と太さを調整するために、背景色と影を初期化 */
+    background-color: transparent;
+    box-shadow: none;
+}
+
+/* 選択状態（チェック済み）のスタイル */
+.kengaku-yoyaku-input-form input[type="checkbox"]:checked {
+    /* チェック済みの枠線はそのまま */
+    border: 1px solid #769C83;
+}
+
+/* 選択状態のチェックマーク表示 */
+.kengaku-yoyaku-input-form input[type="checkbox"]:checked::before {
+    content: '\2714'; /* ユニコードのチェックマーク (✓) */
+    display: block;
+    
+    /* チェックマークのサイズ、色、配置を調整 */
+    font-size: 1.8rem; /* チェックマークのサイズ */
+    font-weight: 900; 
+    color: #769C83; /* チェックマークの色 */
+    line-height: 1; /* 垂直方向の中央揃えを補助 */
+    text-align: center;
+}
+
+/* ホバー時のスタイル */
+.kengaku-yoyaku-input-form input[type="checkbox"]:hover {
+    border: 1px solid #8DBA9C; /* ホバー時の枠線の色 */
+}
+
+/* チェック済みかつホバー時のスタイル */
+.kengaku-yoyaku-input-form input[type="checkbox"]:checked:hover {
+    border: 1px solid #8DBA9C; /* チェック済み・ホバー時の枠線の色 */
+}
+
+/* チェック済みかつホバー時のチェックマークの色 */
+.kengaku-yoyaku-input-form input[type="checkbox"]:checked:hover::before {
+    color: #8DBA9C; /* チェックマークの色をホバー時の色に合わせる */
+}
+
+/* チェックボックス終わり *****************************************/
+
+
+/* 見学予約ページのラジオボタン＆チェックボックス *****************************/
+
+/* ラジオボタンとチェックボックスの両方に適用 */
+.kengaku-yoyaku-input-form input[type="radio"],
+.kengaku-yoyaku-input-form input[type="checkbox"] {
+    /* 必須のプロパティ */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+
+    /* 1. サイズの維持に重要 */
+    min-width: 1.6rem; /* ラジオボタンの通常時のremサイズに合わせる */
+    min-height: 1.6rem;
+    
+    /* 2. Flexbox/Gridによるサイズ崩れを完全に防止 */
+    flex-shrink: 0; 
+    
+    /* 以下は既存のスタイルを維持 */
+    width: 1.6rem; /* チェックボックスは1.2remであればそれを維持 */
+    height: 1.6rem;
+    border: 1px solid #769C83;
+}
+
+/* メディアクエリのvw指定にも flex-shrink: 0; を適用するのが確実 */
+@media only screen and (max-width: 768px) {
+    .kengaku-yoyaku-input-form input[type="radio"],
+    .kengaku-yoyaku-input-form input[type="checkbox"] {
+        width: 3.3333vw;
+        height: 3.3333vw;
+        margin: 0.8333vw 1.0417vw 0 0;
+        
+        /* 念のためここにも適用 */
+        flex-shrink: 0; 
+        min-width: 3.3333vw; 
+        min-height: 3.3333vw;
+    }
+    .kengaku-yoyaku-date{
+    width: 60%;
+    }
+    .kengaku-yoyaku-input-people{
+    width: 40%;
+    }
+}
+
+/* 見学予約ページのラジオボタン＆チェックボックス　終わり **************************/
+
+
+/**********************************************/
+/*              プライバシーポリシー　　　　　　　*/
+/**********************************************/
+
+.privacy-policy-wrapper li {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--p-size);
+    font-weight: 400;
+    /* line-height: 1.6; */
+}
+.privacy-policy-wrapper ol {
+    list-style-position: inside;
+    padding-left: 1.5em;
+    margin-bottom: 10px;
+}
+.privacy-policy-wrapper h2 {
+    margin: 30px 0 10px 0;
+}
+.privacy-policy-address{
+    margin-top: 20px;
+}
+.privacy-policy-to-contact{
+    margin: 20px 0;
+}
+
+
+/**********************************************/
+/*           　   取扱店  　　　　　　　　　*/
+/**********************************************/
+
+.tempo-txt{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.tempo-prefecture{
+    border-top: 1px solid #000;
+    padding: 50px 0 0px 0;
+}
+/* 取り扱い店舗ページ内の<h3>のフォント変更 */
+.tempo-name{
+    font-size: 2.4rem;
+    font-weight: 400;
+    margin: 100px 0 10px 0;
+}
+.tempo-each{
+    display: flex;
+    justify-content: space-between;
+    gap: 3%;
+    margin: 0px 0 100px 0;
+}
+.tempo-each-address{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 53%;
+}
+.tempo-each-address p{
+    margin-top: 1em;
+}
+.tempo-each img{
+    max-width: 100%;
+    height: auto;
+}
+.tempo-each-map {
+    width: 44%;
+    height: auto;
+}
+.tempo-each-map iframe {
+    width: 100%; 
+    height: 100%; 
+}
+
+/* タブレットレイアウト : 768 px以下****************************************/
+@media only screen and (max-width: 768px) {
+    /* 取り扱い店舗ページ内の<h3>のフォント変更 */
+    .tempo-name{
+        font-size: 2.74rem;
+    }
+    .tempo-each{
+        display: block;
+    }
+    .tempo-each-address {
+        width: 100%;
+    }
+    .tempo-each-map {
+        width: 100%;
+        margin-top: 5%;
+    }
+
+    .tempo-each-map {
+        /* ★Padding Hack★ */
+        position: relative; 
+        height: 0;           /* 高さを0にする */
+        padding-top: 70%;  /* 幅に対する高さの割合 */
+        overflow: hidden; 
+    }
+    .tempo-each-map iframe {
+        /* ★親要素（.tempo-each-map）いっぱいに絶対配置する★ */
+        position: absolute; 
+        top: 0;
+        left: 0;
+    }
+}
+
+
+

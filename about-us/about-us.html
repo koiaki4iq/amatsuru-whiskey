@@ -1,0 +1,355 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+
+    <!--ビューポート-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>沿革|天鶴蒸留所</title>
+    <link href="../css/reset.css" rel="stylesheet">
+    <link href="../css/style-saito.css" rel="stylesheet">
+    <link href="../css/style-kikuchi.css" rel="stylesheet">
+    <link href="../css/style-koide.css" rel="stylesheet">
+    <link href="../css/style-kyoutuu.css" rel="stylesheet">
+
+    <!-- googleフォント -->
+    <!-- Shippori Mincho -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap" rel="stylesheet">
+    <!-- Noto Serif JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap" rel="stylesheet">
+
+    <!--jQuery本体-->
+    <script src="../js/jquery-1.11.2.min.js"></script>
+
+    <!--ready関数-->
+
+    <script>
+        $(function () {
+            "use strict";
+            {
+                const hamburger = document.querySelector('.hamburger');
+                const nav = document.querySelector('.nav');
+
+                hamburger.addEventListener('click', function () {
+                    hamburger.classList.toggle('open');
+                    nav.classList.toggle('open');
+                });
+            }
+
+            const $timelineItems = $('.time-line-item');
+            const $timeNavItems = $('.about-us_page-time-nav li');
+            const $timeNav = $('.about-us_page-time-nav');
+            const $timelineSection = $('.about-us_page-section');
+
+            const headerHeight = 130;
+
+            // スクロール時に実行される関数
+            function checkTimelineScroll() {
+                const scrollPos = $(window).scrollTop();
+
+                // ----------------------------------------------------
+                // 1. タイムラインナビゲーションの表示/非表示を制御
+                // ----------------------------------------------------
+
+                // タイムラインセクションの終了位置を計算
+                const sectionBottomOffset = $timelineSection.offset().top + $timelineSection.outerHeight();
+
+                // ✨ 修正箇所 ✨
+                // 画面上端 (scrollPos) がタイムラインセクションの終了位置 (sectionBottomOffset) 
+                // を完全に超えたらナビを非表示にする (+10はマージン)
+                if (scrollPos > sectionBottomOffset + 10) {
+                    $timeNav.addClass('hidden-at-end');
+                } else {
+                    $timeNav.removeClass('hidden-at-end');
+                }
+
+                // ----------------------------------------------------
+                // 2. アクティブクラスの切り替え (既存ロジック)
+                // ----------------------------------------------------
+
+                $timeNavItems.removeClass('active');
+                let foundActive = false;
+
+                $timelineItems.each(function () {
+                    const $item = $(this);
+                    const itemTop = $item.offset().top - headerHeight;
+                    const itemBottom = itemTop + $item.outerHeight();
+
+                    if (scrollPos >= itemTop && scrollPos < itemBottom) {
+                        const targetId = $item.attr('id');
+                        $timeNavItems.filter(`[data-target="${targetId}"]`).addClass('active');
+                        foundActive = true;
+                        return false;
+                    }
+                });
+
+                if (!foundActive) {
+                    $timeNavItems.first().addClass('active');
+                }
+            }
+
+            $(window).on('scroll', checkTimelineScroll);
+            checkTimelineScroll();
+
+        });
+    </script>
+
+</head>
+
+<body id="about-us_page">
+    <div id="wrapper">
+        <!-- header -->
+        <header class="header">
+            <div class="top-globalnav">
+                <h2><a href="../top.html"><img src="../img/top_logomark_11727.png" width="117" height="27" alt="天鶴蒸留所ロゴ"></a>
+                </h2>
+                <nav class="top-nav">
+                    <ul>
+                        <li><a href="../about-zyoryuzyo/about-zyoryuzyo.html">天鶴について</a></li>
+                        <li><a href="../item-all/item-all.html">商品一覧</a></li>
+                        <li><a href="../tempo/tempo.html">取扱店</a></li>
+                        <li><a href="../about-us/about-us.html">天鶴の沿革</a></li>
+                    </ul>
+                    <!-- b3 -->
+                    <div class="header-book-btn">
+                        <a href="../kengaku-yoyaku/kengaku-yoyaku.html" class="box-button box-button-short">見学予約</a>
+                    </div>
+                </nav>
+            </div>
+            <div class="header__container">
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="../kengaku-yoyaku/kengaku-yoyaku.html">天鶴蒸留所見学のご予約</a></li>
+                        <li class="nav__item"><a href="../about-zyoryuzyo/about-zyoryuzyo.html">天鶴について</a></li>
+                        <li class="nav__item"><a href="../item-all/item-all.html">商品一覧</a></li>
+                        <li class="nav__item"><a href="../tempo/tempo.html">取扱店</a></li>
+                        <li class="nav__item"><a href="../about-us/about-us.html">天鶴の沿革</a></li>
+                        <li class="nav__item"><a href="../top.html">home</a></li>
+                    </ul>
+                </nav>
+                <button type="button" class="hamburger">
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+
+        <!-- main -->
+        <main>
+            <!-- <section class=""> -->
+
+            <div class="yohaku">
+                <div class="yohaku-yes yohaku-mini m-top-section-none">
+                    <h1>沿革
+                        <br><span class="about-us_page-h1-sub">～九州の自然から生み出された天鶴ウイスキー～
+                    </h1>
+                    <div class="about-us_page-nav-section">
+                        <div class="about-us_page-time-nav">
+                            <nav>
+                                <div>
+                                    <ul>
+                                        <li data-target="navgroup-01"><a href="#navgroup-01">1980年代</a></li>
+                                        <li data-target="navgroup-02"><a href="#navgroup-02">1990年代</a></li>
+                                        <li data-target="navgroup-03"><a href="#navgroup-03">2000年代</a></li>
+                                        <li data-target="navgroup-04"><a href="#navgroup-04">2010年代</a></li>
+                                        <li data-target="navgroup-05"><a href="#navgroup-05">2020年代</a></li>
+                                    </ul>
+                                </div>
+                            </nav>
+                        </div>
+
+
+                        <section class="about-us_page-section">
+
+                            <!--  -->
+
+                            <div class="time-line-item time-line-item-start" id="navgroup-01">
+                                <div class="time-line-year-col">
+                                    <div class="time-line-year-col-d-f">
+
+                                        <h2>1982</h2>
+                                        <p>昭和57年</p>
+                                    </div>
+                                </div>
+                                <div class="time-line-event-col">
+                                    <div class="time-line-event-img time-line-event-img-tall">
+                                        <figure><img src="../img/about-us-1982.png" width="" height=""
+                                                alt="天鶴蒸留所設立時の写真">
+                                    </div>
+                                    <div class="time-line-event-txt">
+                                        <div>
+                                            <h3>天鶴蒸留所設立</h3>
+                                            <p>創業者である天鶴憂寿稀が、故郷である日本の豊かな自然と良質な水にこだわり、九州の地に蒸留所を設立。</p>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--  -->
+                            <div class="time-line-item time-line-item-center" id="navgroup-02">
+                                <div class="time-line-year-col">
+                                    <div class="time-line-year-col-d-f">
+
+                                        <h2>1991</h2>
+                                        <p>平成3年</p>
+                                    </div>
+                                </div>
+                                <div class="time-line-event-col">
+                                    <div class="time-line-event-txt">
+                                        <div>
+                                            <h3>カスクプログラムの確立</h3>
+                                            <p>バーボン樽、シェリー樽、国産ミズナラ樽など複数種の樽熟成を計画的に運用。樽由来の風味寄与を数値とテイスティングで蓄積した。後の18年ボトルの原動力となる。
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--  -->
+                            <div class="time-line-item time-line-item-center" id="navgroup-03">
+                                <div class="time-line-year-col">
+                                    <div class="time-line-year-col-d-f">
+
+                                        <h2>2003</h2>
+                                        <p>平成15年</p>
+                                    </div>
+                                </div>
+                                <div class="time-line-event-col">
+                                    <div class="time-line-event-img time-line-event-img-tall">
+                                        <figure><img src="../img/about-us-2003.png" width="" height=""
+                                                alt="国際コンペティションで金賞のメダル">
+                                    </div>
+                                    <div class="time-line-event-txt">
+                                        <div>
+                                            <h3>受賞と知名度の向上</h3>
+                                            <p>天鶴18年が、権威ある国際コンペティションで金賞を受賞。日本初のプレミアムブランドとしての地位を確立。</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--  -->
+                            <div class="time-line-item time-line-item-center" id="navgroup-04">
+                                <div class="time-line-year-col">
+                                    <div class="time-line-year-col-d-f">
+                                        <h2>2010</h2>
+                                        <p>平成22年</p>
+                                    </div>
+                                </div>
+                                <div class="time-line-event-col time-line-event-col-d-block">
+                                    <div class="time-line-event-img time-line-event-img-wide">
+                                        <figure><img src="../img/about-us-2010.png" width="" height=""
+                                                alt="創業30周年記念　試飲イベント">
+                                    </div>
+                                    <div class="time-line-event-txt">
+                                        <div>
+                                            <h3>創業30周年記念イベント</h3>
+                                            <p>創業30周年を記念し、地域の人々へ感謝を込め創業祭を開催。地元住民を招き、蒸留所の特別見学ツアーや蒸留所ホールを開放しコンサート、展示会を開催。地域限定記念ボトルも発売。天鶴蒸留所が、土地と人に育まれるウイスキーであることを改めて示しました。
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--  -->
+                            <div class="time-line-item" id="navgroup-05">
+                                <div class="time-line-year-col">
+                                    <div class="time-line-year-col-d-f">
+
+                                        <h2>2020</h2>
+                                        <p>令和2年</p>
+                                    </div>
+                                </div>
+                                <div class="time-line-event-col">
+                                    <div class="time-line-event-txt">
+                                        <div>
+                                            <h3>環境負荷低減への取り組み</h3>
+                                            <p>蒸留工程で使用する熱源の一部を再生可能エネルギーに切り替え、地域社会と環境に配慮したウイスキー造りを本格化。オークや桜を地元に植樹し、次世代につなげる活動を開始。</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </section>
+
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- footer -->
+        <div class="footer-wrapper">
+            <footer class="top-footer">
+                <div class="footer-df01">
+                    <div>
+                        <div class="footer-info">
+                            <div>
+                                <h2>天鶴蒸留所</h2>
+                            </div>
+                            <table class="footer-table">
+                                <tr>
+                                    <th>営業時間</th>
+                                    <td>9:00〜16:00</td>
+                                </tr>
+                                <tr>
+                                    <th>休館日</th>
+                                    <td>12/29〜1/3 ※臨時休業あり</td>
+                                </tr>
+                                <tr>
+                                    <th>所在地</th>
+                                    <td>〒000-0000 宮崎県天鶴市天鶴町0-0-0</td>
+                                </tr>
+                                <tr>
+                                    <th>電話番号</th>
+                                    <td>000-000-0000</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="footer-links">
+                            <a href="../kaisya-gaiyo/kaisya-gaiyo.html">
+                                <p>会社概要</p>
+                            </a>
+                            <a href="../privacy-policy/privacy-policy.html">
+                                <p>プライバシーポリシー</p>
+                            </a>
+                            <a href="../toiawase/toiawase.html">
+                                <p>お問い合わせ</p>
+                            </a>
+                            <a href="../top.html">
+                                <p>HOME</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-map"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d107386.7858518494!2d131.34009560595064!3d32.743517102274616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sja!2sjp!4v1759999570586!5m2!1sja!2sjp"
+                            width="500" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="footer-df02">
+                    <div class="footer-df03">
+                        <div>
+                            <p>お酒は20歳になってから。飲み過ぎには注意しましょう。 飲酒運転は法律で禁止されています。 </p>
+                        </div>
+                        <div>
+                            <p>妊娠中や授乳期の飲酒は胎児・乳児の発育に影響するおそれがありますので、気をつけましょう。</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>© 2025 株式会社 天鶴</h4>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* ページコンテンツ幅 */
+/* #top_page .yohaku-yes,
+#about-zyoryuzyo_page .yohaku-yes,
+#about-us_page .yohaku-yes,
+#item-all_page .yohaku-yes,
+#item1_page .yohaku-yes,
+#tempo_page .yohaku-yes {
+    background-color: aqua;
+}
+ */
+
+#memo_page{
+    background-color: rgb(255, 255, 255);
+}
+
+#memo_page .yohaku{
+    background-color: pink;
+}
+
+#memo_page .yohaku-mini {
+    background-color: rgb(17, 126, 126);
+}
+
+#memo_page .yohaku-small {
+    background-color: aqua;
+}
+
+#memo_page .yohaku-large {
+    background-color: rgb(0, 128, 255);
+}
+
+#memo_page {
+    height: 20000px;
+}
+
+#memo_page .mokuji{
+    width: 100%;
+    color: rgb(0, 0, 0);
+    border-top: #e61b1b 5px solid;
+    background-color: #ff5656;
+}
+
+/* #memo_page section{
+    background-color: bisque;
+} */
+
+#memo_page h1{
+    background-color: azure;
+}
+

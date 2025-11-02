@@ -1,0 +1,549 @@
+@charset "utf-8";
+/* CSS Document */
+
+/**********************************************/
+/*              全ページ共通  　　　　　　　　　*/
+/**********************************************/
+
+main {
+    margin-top: 80px;
+}
+
+.footer-wrapper {
+    margin-top: 100px;
+}
+
+/* 左右の余白を背景グレーにする */
+/* 1200px以上 */
+.yohaku {
+    background-color: #e9e9e8;
+}
+
+
+/* 左右余白ありのセクションの設定 */
+.yohaku-yes {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+/* 余白なし画像 */
+.yohaku-no img {
+    width: 100%;
+
+}
+
+img {
+    height: auto;
+}
+
+
+/* 余白なしで画像と文字を重ねる */
+.overlay-under {
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+
+    /* 重ねて、画像の上に配置する */
+    top: 50%;
+    left: 50%;
+    /* 位置の調整は↓で*/
+    transform: translate(-50%, -50%);
+}
+
+/* 各ページ左右の余白 */
+.yohaku-mini {
+    padding: 0 100px;
+}
+
+.yohaku-small {
+    padding: 0 150px;
+}
+
+.yohaku-large {
+    padding: 0 280px;
+}
+
+:root {
+    --m-top-section: 200px;
+    --m-top-section-none: 100px;
+}
+
+/* sectionのtopに余白 */
+.m-top-section {
+    margin-top: var(--m-top-section);
+}
+
+/* sectionのtopに余白なし */
+.m-top-section-none {
+    padding-top: var(--m-top-section-none);
+}
+
+/* フォント */
+/* 1. htmlのベースサイズを調整（1remが10px相当になる） */
+html {
+    font-size: 62.5%;
+}
+
+
+/* デフォルトのfont-sizeの定義 */
+:root {
+    /* px値を10で割ってremに変換 */
+    --h1-size: 3.4rem;
+    --h2-size: 2.8rem;
+    --h3-size: 1.6rem;
+    --p-size: 1.6rem;
+    --footer-p-size: 1.4rem;
+    --box-button-long-size: 2.8rem;
+    --box-button-long-small-size: 2.8rem;
+}
+
+h1 {
+    font-family: "Shippori Mincho", serif;
+    font-size: var(--h1-size);
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    padding-bottom: 80px;
+}
+
+h2 {
+    font-family: "Shippori Mincho", serif;
+    font-size: var(--h2-size);
+    font-style: normal;
+    font-weight: 400;
+}
+
+/* h2.padding-bottom {
+    padding-bottom: 1.5em;
+} */
+
+h3 {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--h3-size);
+    font-weight: bold;
+}
+
+main p {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--p-size);
+    font-weight: 400;
+}
+
+footer {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--footer-p-size);
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* box-button-longの配置 */
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+/* アンダーバーボタン左揃え */
+.underbar-button-left {
+    display: flex;
+    align-items: flex-start;
+}
+
+/* header */
+
+
+/* footer */
+
+
+
+/*** レスポンシブデザイン *********************************/
+
+/*PCレイアウト*/
+#wrapper {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    color: #030000;
+    background-color: #e9e9e8;
+}
+
+/* ボックスデザインのボタン（アニメーション設定） */
+.box-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+
+    /* border-radius: 0.5rem; */
+    --box-button-long-border-radius: 0.5rem;
+    border-radius: var(--box-button-long-border-radius);
+
+    background-image: linear-gradient(to right, #8DBA9C 50%, #769C83 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: background-position 0.5s ease-out;
+}
+
+.box-button:hover {
+    background-position: left bottom;
+    transition-delay: 0.1s;
+}
+
+/* ボックスデザイン（width大） */
+.box-button-long {
+    font-family: "Shippori Mincho", serif;
+    font-style: normal;
+    font-weight: 400;
+
+    /* カスタムプロパティでデフォルトサイズを定義 */
+    /* --box-button-long-width: 53.333vw;
+    --box-button-long-height: 7.9167vw; */
+    --box-button-long-width: 400px;
+    --box-button-long-height: 62px;
+
+
+    /* カスタムプロパティを適用 */
+    font-size: var(--box-button-long-size);
+    width: var(--box-button-long-width);
+    height: var(--box-button-long-height);
+}
+
+/* ボックスデザインのボタン（スモール） */
+.box-button-long-small {
+    width: calc(var(--box-button-long-width) * 0.8);
+    height: calc(var(--box-button-long-height) * 0.8);
+    font-size: calc(var(--box-button-long-size) * 0.8);
+}
+
+/* ボックスデザイン（width小） */
+.box-button-short {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--footer-p-size);
+    font-weight: 400;
+
+    /* カスタムプロパティでデフォルトサイズを定義 */
+    --box-button-short-width: 133px;
+    --box-button-short-height: 42px;
+
+    /* カスタムプロパティを適用 */
+    width: var(--box-button-short-width);
+    height: var(--box-button-short-height);
+}
+
+/* アンダーバーのボタン */
+.underbar-button {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--p-size);
+    color: inherit;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 下線（::after疑似要素）のスタイル定義 */
+.underbar-button::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: currentColor;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+/* ホバー時のスタイル */
+.underbar-button:hover::after {
+    transform: translateX(0);
+    transition-delay: 0.1s;
+}
+
+/* @media ******************************************************/
+
+@media only screen and (max-width: 1200px) {
+
+    #wrapper {
+        width: 100%;
+    }
+
+
+    /* 各ページ左右の余白 */
+    .yohaku-mini {
+        padding-left: 8.3333vw;
+        padding-right: 8.3333vw;
+    }
+
+    .yohaku-small {
+        padding-left: 12.5vw;
+        padding-right: 12.5vw;
+    }
+
+    .yohaku-large {
+        padding-left: 23.3333vw;
+        padding-right: 23.3333vw;
+    }
+
+}
+
+/* タブレットレイアウト : 768 px以下。PCレイアウトからスタイルを継承。 */
+
+@media only screen and (max-width: 768px) {
+
+    #wrapper {
+        width: 100%;
+    }
+
+    main {
+        margin-top: 60px;
+    }
+
+
+    /* 768 px 以下：画面の幅に合わせてフォントも小さくなる */
+    html {
+        font-size: 1.302vw;
+    }
+
+    :root {
+        --h1-size: 4.0rem;
+        --h2-size: 3.2rem;
+        --h3-size: 2.56rem;
+        --p-size: 2.56rem;
+        --footer-p-size: 2.24rem;
+        --box-button-long-size: 3.2rem;
+    }
+
+    .box-button {
+        --box-button-long-border-radius: 0.4167vw;
+    }
+
+    .box-button-long {
+        --box-button-long-width: 59.5312vw;
+        --box-button-long-height: 8.073vw;
+    }
+
+    .box-button-short {
+        --box-button-short-width: 27.7083vw;
+        --box-button-short-height: 8.75vw;
+    }
+
+}
+
+/* モバイルレイアウト : 480 px 以下。PCレイアウト、タブレットレイアウトからスタイルを継承。 */
+
+/*@media only screen and (max-width: 480px) {
+
+     480 pxの時のフォントサイズ */
+    /* :root {
+        --h1-size: 2.5rem;
+        --h2-size: 2.0rem;
+        --h3-size: 1.6rem;
+        --p-size: 1.6rem;
+        --footer-p-size: 1.4rem;
+        --button-a-size: 2.0rem;
+    } */
+
+    /* 480 px 以下：画面の幅に合わせてフォントも小さくなる */
+    /* html {
+        font-size: 2.0833vw;
+    } 
+}*/
+
+@media screen and (max-width: 400px) {
+      main {
+        margin-top: 50px;
+    }
+}
+
+/**********************************************/
+/*              全ページ共通終了  　　　　　　　　　*/
+/**********************************************/
+
+
+/**********************************************/
+/*          問い合わせ・見学予約共通項目    　  　　*/
+/**********************************************/
+
+/* 入力項目全体と送信ボタンの距離 */
+.form-group {
+    margin-bottom: 70px;
+}
+
+/* 各質問項目の下に余白 */
+.input-item {
+    margin-bottom: 30px;
+}
+
+/* 各項目の見出しの下に余白 */
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* 各項目の見出し・入力文字のフォントの設定 */
+label,
+input,
+input::placeholder,
+textarea,
+textarea::placeholder {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--p-size);
+    font-weight: 400;
+}
+
+/* ご質問・ご意見の入力欄について横幅は変更不可 */
+.textarea-question {
+    resize: vertical;
+}
+
+/* 横並びにするクラス、お名前、ラジオボタン */
+.display-f {
+    display: flex;
+}
+
+/* お名前の姓名の間の余白 */
+.space-between {
+    justify-content: space-between;
+}
+
+/* お名前の横幅 */
+.input-name {
+    width: 49%;
+}
+
+/* 横幅いっぱいのinput */
+.input-w100 {
+    width: 100%;
+}
+
+/* input 入力ボックスの設定 ********************************/
+input:not([type="radio"]),
+textarea:not([type="radio"]) {
+    border: 1px solid #ccc;
+    --input-border-radius: 0.3rem;
+    border-radius: var(--input-border-radius);
+    padding: 1.2rem 1rem 1rem 1rem;
+    box-sizing: border-box;
+}
+
+input:not([type="radio"]):focus,
+textarea:not([type="radio"]):focus {
+    outline: none;
+    border: 1px solid #ccc;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #aaa;
+}
+
+.input-question {
+    resize: vertical;
+    height: 150px;
+}
+
+/* ラジオボタン ********************************/
+/* ラジオボタン同士の間隔 */
+.radio-margin-r {
+    margin-right: 100px;
+}
+
+input[type="radio"] {
+    /* 既存のコードを維持 */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 1.6rem;
+    height: 1.6rem;
+    border: 1px solid #769C83;
+    border-radius: 50%;
+    outline: none;
+    cursor: pointer;
+    vertical-align: middle;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 4px 5px 0 0;
+}
+
+input[type="radio"]:checked::before {
+    content: '';
+    display: block;
+
+    width: 0.8rem;
+    height: 0.8rem;
+
+    border-radius: 50%;
+    background-color: #769C83;
+}
+
+input[type="radio"]:hover {
+    border: 1px solid #8DBA9C;
+}
+
+input[type="radio"]:checked:hover {
+    border: 1px solid #8DBA9C;
+}
+
+input[type="radio"]:checked:hover::before {
+    background-color: #8DBA9C;
+}
+
+@media only screen and (max-width: 768px) {
+
+    .display-f.space-between {
+        display: block;
+    }
+
+    /* お名前の横幅も修正が必要です */
+    .input-name {
+        width: 100%;
+        margin-bottom: 1.3021vw;
+    }
+
+    input:not([type="radio"]) {
+        ---input-border-radius: 0.25vw;
+    }
+
+    .radio-margin-r {
+        margin-right: 8.3333vw;
+    }
+
+    input[type="radio"] {
+        /* 既存のコードを維持 */
+        width: 3.3333vw;
+        height: 3.3333vw;
+        margin: 0.8333vw 1.0417vw 0 0;
+    }
+
+    input[type="radio"]:checked::before {
+        width: 1.6667vw;
+        height: 1.6667vw;
+    }
+
+    input[type="radio"]:hover {
+        border: 1px solid #8DBA9C;
+    }
+
+    input[type="radio"]:checked:hover {
+        border: 1px solid #8DBA9C;
+    }
+
+    input[type="radio"]:checked:hover::before {
+        background-color: #8DBA9C;
+    }
+
+
+
+}
+
+/**********************************************/
+/*      終了〜問い合わせ・見学予約共通項目      　　*/
+/**********************************************/

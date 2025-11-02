@@ -1,0 +1,769 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* アンダーバーのボタン */
+.top-nav li a,
+.nav__item a,
+.footer-links p {
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover p {
+    color: #c8c8c8;
+}
+
+.top-nav li a:hover {
+    color: #769C83;
+}
+/* ********************* */
+
+
+.item-all_page-item1 a{
+        transition: color 0.3s ease;
+}
+
+.item-all_page-item1 a:hover{
+    color: #88918b;
+}
+
+/**********************************************/
+/*               商品一覧     　　　　　　　　　*/
+/**********************************************/
+
+.item-all_page-item1 img {
+    margin-bottom: 2rem;
+}
+
+.item-all_page-item1 h3,
+.item-all_page-item1 p {
+    text-align: center;
+}
+
+.item-all_page-overlay {
+    color: #FFFF;
+    width: 300px;
+}
+
+.item-all_page-overlay h2 {
+    color: #bfbfbf;
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--h2-size);
+    margin-bottom: 0.8rem;
+}
+
+.item-all_page-overlay-text-shadow {
+    text-shadow: 0px 0px 30px rgba(0, 0, 0, 1);
+}
+
+.item-all_page-item-all {
+    display: flex;
+    justify-content: space-between;
+}
+
+.item-all-img-full img {
+    width: 1920px;
+    height: auto;
+}
+
+.item1-img-full,
+.item-all-img-full {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+}
+
+:root {
+    --item-all_page-overlay-right: 250px;
+    --item-all_page-overlay-left: -200px;
+
+}
+
+.item-all_page-overlay-right {
+    margin-left: var(--item-all_page-overlay-right);
+}
+
+.item-all_page-overlay-left {
+    margin-left: var(--item-all_page-overlay-left);
+}
+
+.item-all_page-item-all-none {
+    transition:
+        opacity 0.5s ease-in-out,
+        max-height 0.5s ease-in-out;
+
+    max-height: 500px;
+    overflow: visible;
+    opacity: 1;
+}
+
+.item-all_page-underbar-button {
+    margin-top: 2rem;
+}
+
+/* 画像をホバーした時の使用 */
+.item-all_page-item1 img {
+    transition: transform 0.4s ease-out;
+    overflow: hidden;
+}
+
+.item-all_page-item1 a:hover img {
+    transform: scale(1.08);
+}
+
+.item-all-img-full img {
+    transition: transform 0.4s ease-out;
+}
+
+.item-all-img-full:hover img {
+    transform: scale(1.05);
+}
+
+.item-all-img-full {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+@media only screen and (max-width: 1200px) {
+    .item-all_page-item1 img {
+        width: 12.8333vw;
+        height: auto;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .item-all_page-item-all-none {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+    }
+
+    .item-all_page-item1 h3 {
+        font-size: 2.0833vw;
+    }
+
+    .item-all_page-item1 p {
+        font-size: 2.0833vw;
+    }
+
+    #item-all_page .m-top-section {
+        margin-top: var(--m-top-section-none);
+    }
+
+    .item-all_page-overlay h2 {
+        margin-bottom: 1.0417vw;
+    }
+
+    :root {
+        --item-all_page-overlay-right: 32.5521vw;
+        --item-all_page-overlay-left: -26.0417vw;
+
+    }
+
+    .item-all_page-overlay-right {
+        /* margin-top: -9.1146vw; */
+        margin-left: calc(var(--item-all_page-overlay-right) - 7.8125vw);
+    }
+
+
+    .item-all_page-overlay-left {
+        /* margin-top: -6.5104vw; */
+        margin-left: calc(var(--item-all_page-overlay-left) + 5.4167vw);
+    }
+
+    .item1-img-full,
+    .item-all-img-full {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        height: auto;
+    }
+
+
+    .item-all-img-full img {
+        width: 187.5vw;
+        height: auto;
+    }
+
+    .item-all_page-overlay {
+        width: 40.0625vw;
+    }
+
+}
+
+
+/**********************************************/
+/*           終了（ 商品一覧）     　　　　　　*/
+/**********************************************/
+
+/**********************************************/
+/*          　　　　商品１ 　　　    　　　　　　*/
+/**********************************************/
+
+.item1_page-table {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--p-size);
+    font-weight: 400;
+    color: #FFFF;
+}
+
+.item1_page-table {
+    /* width: 30%; */
+    border-collapse: collapse;
+    border-top: 2px solid #FFFF;
+    border-bottom: 2px solid #FFFF;
+}
+
+.item1_page-table tr {
+    height: 4rem;
+}
+
+.item1_page-table tr:not(:last-child) {
+    border-bottom: 1px solid #ccc;
+}
+
+.item1_page-table th {
+    width: 10rem;
+    text-align: center;
+}
+
+.item1_page-table td {
+    width: 20rem;
+    text-align: left;
+}
+
+.item1_page-display-f {
+    display: flex;
+}
+
+:root {
+    --item1_page-img-width: 40%;
+}
+
+.item1_page-img {
+    margin-right: 10;
+    width: var(--item1_page-img-width);
+}
+
+.item1_page-setumei {
+    width: calc(100% - var(--item1_page-img-width) - 10%);
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.item1_page-txt h2 {
+    margin-bottom: 0.5rem;
+}
+
+.item1_page-txt {
+    margin-bottom: 5rem;
+}
+
+.item1_page-kingaku {
+    margin-bottom: 3rem;
+}
+
+.item1_page-img {
+    text-align: center;
+}
+
+.item1_page-overlay {
+    width: 40rem;
+}
+
+.item1-img-full h2 {
+    color: #FFFF;
+    margin-bottom: 15px;
+}
+
+    #item1_page .overlay {
+        transform: translate(15%, -30%);
+
+    }
+
+
+/* 味わい表 */
+#item1_page .rating-scale {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--p-size);
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+#item1_page .scale-header {
+    margin-bottom: 5px;
+}
+
+#item1_page .scale-title {
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    transform: translateY(-8px);
+}
+
+#item1_page .scale-labels {
+    display: flex;
+    justify-content: space-between;
+}
+
+#item1_page .label-low-high {
+    color: #555;
+}
+
+
+#item1_page .scale-bar-wrapper {
+    display: flex;
+    position: relative;
+    height: 10px;
+    background-color: #c8c8c8;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#item1_page .scale-segment {
+    flex-grow: 1;
+    height: 100%;
+}
+
+#item1_page .scale-segment:last-child {
+    border-right: none;
+}
+
+#item1_page .scale-indicator {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #769C83;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+#item1_page .position-1 {
+    left: 0%;
+}
+
+#item1_page .position-2 {
+    left: calc(100% / 4 * 1);
+}
+
+#item1_page .position-3 {
+    left: calc(100% / 4 * 2);
+}
+
+#item1_page .position-4 {
+    left: calc(100% / 4 * 3);
+}
+
+#item1_page .position-5 {
+    left: 100%;
+}
+
+.item1-img-full img {
+    width: 1920px;
+    height: auto;
+}
+
+.item1_page-setumei {
+    transition: width 0.5s ease-in-out, margin-top 0.5s ease-in-out;
+}
+
+
+@media only screen and (max-width: 1200px) {
+    .item1_page-tasting-note-img {
+        width: 75vw;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .item1_page-img img {
+        width: 20.0521vw;
+        /* width: 32.0833vw; */
+        height: auto;
+    }
+
+    .item1_page-display-f {
+        display: block;
+    }
+
+    .item1_page-img {
+        width: 100%;
+    }
+
+    .item1_page-setumei {
+        width: 100%;
+    }
+
+    #item1_page .scale-bar-wrapper {
+        height: 2.3021vw;
+        margin-top: 2.3021vw;
+    }
+
+    #item1_page .scale-indicator {
+        width: 3.0833vw;
+        height: 3.0833vw;
+        border-radius: 50%;
+    }
+
+    .item1-img-full img {
+        width: 250vw;
+        height: auto;
+    }
+
+    .item1-img-full {
+        width: 100%;
+        height: auto;
+    }
+
+    #item1_page table th {
+        width: 15rem;
+    }
+
+    #item1_page table td {
+        width: 25rem;
+    }
+
+    #item1_page .overlay {
+        transform: translate(-20%, -30%);
+
+    }
+
+    .item1_page-m-top {
+        margin-top: 15.6042vw;
+    }
+
+    .item1_page-setumei {
+        margin-top: 8.6042vw;
+    }
+
+    #item1_page .m-top-section {
+        margin-top: 15.6042vw;
+
+    }
+
+    #item1_page .rating-scale {
+        margin-bottom: 5.2083vw;
+    }
+
+    #item1_page .scale-header {
+        margin-bottom: 0.6510vw;
+    }
+
+    #item1_page .scale-bar-wrapper {
+        margin-top: 1.3021vw;
+    }
+
+
+    #item1_page .scale-title {
+        transform: translateY(-1.04166vw);
+    }
+
+}
+
+/**********************************************/
+/*    　　       終了（商品１ ）     　　　　　　*/
+/**********************************************/
+
+/**********************************************/
+/*    　　      沿革　　　　     　　　　　　*/
+/**********************************************/
+
+#about-us_page>h3 {
+    margin-bottom: 0.7rem;
+}
+
+.about-us_page-h1-sub {
+    font-size: calc(var(--h1-size) * 0.5);
+}
+
+.about-us_page-section li {
+    font-family: "Noto Serif JP", serif;
+    font-size: var(--p-size);
+    font-weight: 400;
+}
+
+.about-us_page-time-nav li {
+    font-family: "Noto Serif JP", serif;
+    font-size: calc(var(--p-size) * 0.9);
+    font-weight: 400;
+}
+
+.about-us_page-nav-section {
+    display: flex;
+}
+
+.about-us_page-time-nav ul,
+.about-us_page-section ul {
+    list-style: none;
+}
+
+:root {
+    --about-us_page-time-nav-size: 15%;
+}
+
+.about-us_page-time-nav {
+    width: var(--about-us_page-time-nav-size);
+
+    margin-top: 50px;
+    position: sticky;
+    top: 200px;
+    height: fit-content;
+}
+
+.about-us_page-section {
+    width: abs(calc(100% - var(--about-us_page-time-nav-size)));
+
+    position: relative;
+    margin-top: 20px;
+}
+
+/* -------------------------------------------
+ * タイムラインの全体設定
+ * ------------------------------------------- */
+
+.about-us_page-time-nav li {
+    position: relative;
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+
+.about-us_page-time-nav li::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 1.3rem;
+    height: 1.3rem;
+    border-radius: 50%;
+    background-color: transparent;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.about-us_page-time-nav li.active::before {
+    background-color: #769C83;
+}
+
+.about-us_page-time-nav.hidden-at-end {
+    visibility: hidden;
+}
+
+
+/* タイムラインの各項目 (年号とイベントのペア)*/
+
+.time-line-item {
+    display: flex;
+    position: relative;
+    margin-bottom: 60px;
+    scroll-margin-top: 13rem;
+}
+
+:root {
+    --about-us_page-time-bar-left: 20%;
+}
+
+/* タイムラインの縦線（各項目の丸の下に続く線） */
+.time-line-item::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: var(--about-us_page-time-bar-left);
+    transform: translateX(-50%);
+    width: 3px;
+    background-color: #c8c8c8;
+    z-index: 9;
+}
+
+.time-line-item::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: var(--about-us_page-time-bar-left);
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #769C83;
+    z-index: 10;
+}
+
+/* 1. 始まりと途中の項目 (縦線は下まで伸びる) */
+.time-line-item-start::before,
+.time-line-item-center::before {
+    bottom: -80px;
+}
+
+/* 3. 縦線を引かない最後の項目 (#navgroup-05) */
+.time-line-item:last-child::before {
+    height: 0;
+    content: none;
+}
+
+.time-line-event-txt {
+    display: flex;
+    align-items: center;
+}
+
+.time-line-event-img {
+    margin-right: 30px;
+}
+
+/* 左右のカラム設定 */
+:root {
+    --time-line-col-width: 20%;
+}
+
+.time-line-year-col {
+    width: var(--time-line-col-width);
+}
+
+.time-line-event-col {
+    width: abs(calc(100% - var(--time-line-col-width)));
+    padding: 0 0 0 40px;
+}
+
+/* 左右のイベント配置調整  */
+
+.time-line-year-col h2,
+.time-line-year-col p {
+    text-align: center;
+}
+
+.time-line-year-col {
+    display: flex;
+    justify-content: first baseline;
+    align-items: flex-start;
+}
+
+.time-line-event-col {
+    margin-top: 15px;
+    order: 2;
+
+    display: flex;
+}
+
+.time-line-event-col-d-block {
+    display: block;
+}
+
+.time-line-event-col-d-block .time-line-event-img {
+    margin-bottom: 30px;
+}
+
+.time-line-year-col {
+    order: 1;
+}
+
+.time-line-item.left-event .time-line-event-col {
+    order: 2;
+    text-align: right;
+}
+
+
+@media only screen and (max-width: 1200px) {
+    .time-line-event-img-tall img {
+        width: 27.0833vw;
+    }
+
+    .time-line-event-img-wide img {
+        width: 50.8333vw;
+    }
+
+}
+
+@media only screen and (max-width: 768px) {
+    .about-us_page-time-nav {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+    }
+
+    .time-line-year-col h2 {
+        font-size: 5.5104vw;
+    }
+
+    .time-line-event-col {
+        display: block;
+    }
+
+    :root {
+        --about-us_page-time-nav-size: 0%;
+        --time-line-col-width: 25%;
+        --about-us_page-time-bar-left: 25%;
+    }
+
+    /* .time-line-event-img-tall img {
+
+        width: 42.3177vw;
+    }
+
+    .time-line-event-img-wide img {
+        width: 57.03125vw;
+    } */
+
+    .time-line-event-img-tall img {
+        /* width: 42.3177vw; */
+        /* 縦長の画像 */
+        width: 100%;
+        /* 親要素の幅に合わせる */
+        height: auto;
+    }
+
+    .time-line-event-img-wide img {
+        /* width: 57.03125vw; */
+        /* 横長の画像 (ここを修正) */
+        width: 100%;
+        /* 親要素の幅に合わせる */
+        height: auto;
+    }
+
+    .time-line-event-col-d-block .time-line-event-img {
+        margin-bottom: 3.90625vw;
+    }
+
+    .time-line-event-img {
+        margin: 0 0 3.90625vw 0;
+    }
+
+    .time-line-item::after {
+        width: 4.1667vw;
+        height: 4.1667vw;
+    }
+
+    .time-line-item::before {
+        top: calc(20px + 4.1667vw / 2);
+        width: 3px;
+    }
+
+    .time-line-item-start::before,
+    .time-line-item-center::before {
+        bottom: -90px;
+    }
+
+    .time-line-item-end::before {
+        height: 0;
+        content: none;
+    }
+
+    .time-line-item:last-child::before {
+        height: 0;
+        content: none;
+    }
+
+    .time-line-year-col {
+        display: flex;
+        justify-content: first baseline;
+        align-items: flex-start;
+    }
+}
+
+
+/**********************************************/
+/*    　　       終了（沿革）   　　　　　　*/
+/**********************************************/
